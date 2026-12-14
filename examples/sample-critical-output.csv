@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,evidence-item-1,acquisition_hash_recorded,No acquisition hash recorded,"Without a hash at acquisition, later integrity cannot be proven.",Record SHA-256 at acquisition and verify before every analysis.,0.0,F,CRITICAL
+critical,evidence-item-1,write_blocker_used,Write blocker not used,Mounting original media read-write alters timestamps and data.,Image through a validated hardware or software write blocker.,0.0,F,CRITICAL
+critical,evidence-item-2,acquisition_hash_recorded,No acquisition hash recorded,"Without a hash at acquisition, later integrity cannot be proven.",Record SHA-256 at acquisition and verify before every analysis.,0.0,F,CRITICAL
+critical,evidence-item-2,write_blocker_used,Write blocker not used,Mounting original media read-write alters timestamps and data.,Image through a validated hardware or software write blocker.,0.0,F,CRITICAL
+critical,evidence-item-3,acquisition_hash_recorded,No acquisition hash recorded,"Without a hash at acquisition, later integrity cannot be proven.",Record SHA-256 at acquisition and verify before every analysis.,0.0,F,CRITICAL
+critical,evidence-item-3,write_blocker_used,Write blocker not used,Mounting original media read-write alters timestamps and data.,Image through a validated hardware or software write blocker.,0.0,F,CRITICAL
+high,evidence-item-1,chain_of_custody_complete,Chain of custody is incomplete,Gaps in custody undermine admissibility and trust.,"Log every transfer with person, time, purpose and seal state.",0.0,F,CRITICAL
+high,evidence-item-1,verification_hash_matches,Verification hash does not match,A mismatched hash means the image changed or was corrupted.,"Quarantine the image, re-image from original media, document why.",0.0,F,CRITICAL
+high,evidence-item-2,chain_of_custody_complete,Chain of custody is incomplete,Gaps in custody undermine admissibility and trust.,"Log every transfer with person, time, purpose and seal state.",0.0,F,CRITICAL
+high,evidence-item-2,verification_hash_matches,Verification hash does not match,A mismatched hash means the image changed or was corrupted.,"Quarantine the image, re-image from original media, document why.",0.0,F,CRITICAL
+high,evidence-item-3,chain_of_custody_complete,Chain of custody is incomplete,Gaps in custody undermine admissibility and trust.,"Log every transfer with person, time, purpose and seal state.",0.0,F,CRITICAL
+high,evidence-item-3,verification_hash_matches,Verification hash does not match,A mismatched hash means the image changed or was corrupted.,"Quarantine the image, re-image from original media, document why.",0.0,F,CRITICAL
+medium,evidence-item-1,imaging_log_saved,Imaging log not saved,"Tool, settings and bad-sector handling must be reproducible.",Save the full imaging log with the case file.,0.0,F,CRITICAL
+medium,evidence-item-1,original_sealed_stored,Original media not sealed and stored,Unsealed originals invite tampering claims.,"Seal, label and store originals in access-controlled storage.",0.0,F,CRITICAL
+medium,evidence-item-1,timezone_documented,Timezone basis not documented,Timeline errors of hours come from undocumented time bases.,"Record device timezone, UTC offset and clock-skew measurement.",0.0,F,CRITICAL
+medium,evidence-item-2,imaging_log_saved,Imaging log not saved,"Tool, settings and bad-sector handling must be reproducible.",Save the full imaging log with the case file.,0.0,F,CRITICAL
+medium,evidence-item-2,original_sealed_stored,Original media not sealed and stored,Unsealed originals invite tampering claims.,"Seal, label and store originals in access-controlled storage.",0.0,F,CRITICAL
+medium,evidence-item-2,timezone_documented,Timezone basis not documented,Timeline errors of hours come from undocumented time bases.,"Record device timezone, UTC offset and clock-skew measurement.",0.0,F,CRITICAL
+medium,evidence-item-3,imaging_log_saved,Imaging log not saved,"Tool, settings and bad-sector handling must be reproducible.",Save the full imaging log with the case file.,0.0,F,CRITICAL
+medium,evidence-item-3,original_sealed_stored,Original media not sealed and stored,Unsealed originals invite tampering claims.,"Seal, label and store originals in access-controlled storage.",0.0,F,CRITICAL
+medium,evidence-item-3,timezone_documented,Timezone basis not documented,Timeline errors of hours come from undocumented time bases.,"Record device timezone, UTC offset and clock-skew measurement.",0.0,F,CRITICAL
+low,evidence-item-1,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL
+low,evidence-item-2,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL
+low,evidence-item-3,analyst_notes_signed,Analyst notes not signed,Unsigned notes weaken the examination record.,Sign and date contemporaneous analyst notes.,0.0,F,CRITICAL

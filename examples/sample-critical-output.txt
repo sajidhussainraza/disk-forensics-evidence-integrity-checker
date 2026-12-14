@@ -1,0 +1,86 @@
+Disk Forensics Evidence Integrity Checker
+=========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - evidence-item-1: 0.0/100 (critical)
+  - evidence-item-2: 0.0/100 (high)
+  - evidence-item-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] evidence-item-1: No acquisition hash recorded
+  Without a hash at acquisition, later integrity cannot be proven.
+  Fix: Record SHA-256 at acquisition and verify before every analysis.
+[CRITICAL] evidence-item-1: Write blocker not used
+  Mounting original media read-write alters timestamps and data.
+  Fix: Image through a validated hardware or software write blocker.
+[CRITICAL] evidence-item-2: No acquisition hash recorded
+  Without a hash at acquisition, later integrity cannot be proven.
+  Fix: Record SHA-256 at acquisition and verify before every analysis.
+[CRITICAL] evidence-item-2: Write blocker not used
+  Mounting original media read-write alters timestamps and data.
+  Fix: Image through a validated hardware or software write blocker.
+[CRITICAL] evidence-item-3: No acquisition hash recorded
+  Without a hash at acquisition, later integrity cannot be proven.
+  Fix: Record SHA-256 at acquisition and verify before every analysis.
+[CRITICAL] evidence-item-3: Write blocker not used
+  Mounting original media read-write alters timestamps and data.
+  Fix: Image through a validated hardware or software write blocker.
+[HIGH] evidence-item-1: Chain of custody is incomplete
+  Gaps in custody undermine admissibility and trust.
+  Fix: Log every transfer with person, time, purpose and seal state.
+[HIGH] evidence-item-1: Verification hash does not match
+  A mismatched hash means the image changed or was corrupted.
+  Fix: Quarantine the image, re-image from original media, document why.
+[HIGH] evidence-item-2: Chain of custody is incomplete
+  Gaps in custody undermine admissibility and trust.
+  Fix: Log every transfer with person, time, purpose and seal state.
+[HIGH] evidence-item-2: Verification hash does not match
+  A mismatched hash means the image changed or was corrupted.
+  Fix: Quarantine the image, re-image from original media, document why.
+[HIGH] evidence-item-3: Chain of custody is incomplete
+  Gaps in custody undermine admissibility and trust.
+  Fix: Log every transfer with person, time, purpose and seal state.
+[HIGH] evidence-item-3: Verification hash does not match
+  A mismatched hash means the image changed or was corrupted.
+  Fix: Quarantine the image, re-image from original media, document why.
+[MEDIUM] evidence-item-1: Imaging log not saved
+  Tool, settings and bad-sector handling must be reproducible.
+  Fix: Save the full imaging log with the case file.
+[MEDIUM] evidence-item-1: Original media not sealed and stored
+  Unsealed originals invite tampering claims.
+  Fix: Seal, label and store originals in access-controlled storage.
+[MEDIUM] evidence-item-1: Timezone basis not documented
+  Timeline errors of hours come from undocumented time bases.
+  Fix: Record device timezone, UTC offset and clock-skew measurement.
+[MEDIUM] evidence-item-2: Imaging log not saved
+  Tool, settings and bad-sector handling must be reproducible.
+  Fix: Save the full imaging log with the case file.
+[MEDIUM] evidence-item-2: Original media not sealed and stored
+  Unsealed originals invite tampering claims.
+  Fix: Seal, label and store originals in access-controlled storage.
+[MEDIUM] evidence-item-2: Timezone basis not documented
+  Timeline errors of hours come from undocumented time bases.
+  Fix: Record device timezone, UTC offset and clock-skew measurement.
+[MEDIUM] evidence-item-3: Imaging log not saved
+  Tool, settings and bad-sector handling must be reproducible.
+  Fix: Save the full imaging log with the case file.
+[MEDIUM] evidence-item-3: Original media not sealed and stored
+  Unsealed originals invite tampering claims.
+  Fix: Seal, label and store originals in access-controlled storage.
+[MEDIUM] evidence-item-3: Timezone basis not documented
+  Timeline errors of hours come from undocumented time bases.
+  Fix: Record device timezone, UTC offset and clock-skew measurement.
+[LOW] evidence-item-1: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] evidence-item-2: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+[LOW] evidence-item-3: Analyst notes not signed
+  Unsigned notes weaken the examination record.
+  Fix: Sign and date contemporaneous analyst notes.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

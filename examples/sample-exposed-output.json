@@ -1,0 +1,125 @@
+{
+  "tool": "disk-forensics-evidence-integrity-checker",
+  "version": "1.0.0",
+  "title": "Disk Forensics Evidence Integrity Checker",
+  "organization": "Example Organization",
+  "score": 49.2,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "evidence-item-1",
+      "score": 48.0,
+      "label": "critical"
+    },
+    {
+      "id": "evidence-item-2",
+      "score": 52.0,
+      "label": "high"
+    },
+    {
+      "id": "evidence-item-3",
+      "score": 48.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "evidence-item-1",
+      "id": "acquisition_hash_recorded",
+      "title": "No acquisition hash recorded",
+      "detail": "Without a hash at acquisition, later integrity cannot be proven.",
+      "fix": "Record SHA-256 at acquisition and verify before every analysis."
+    },
+    {
+      "severity": "critical",
+      "subject": "evidence-item-2",
+      "id": "write_blocker_used",
+      "title": "Write blocker not used",
+      "detail": "Mounting original media read-write alters timestamps and data.",
+      "fix": "Image through a validated hardware or software write blocker."
+    },
+    {
+      "severity": "critical",
+      "subject": "evidence-item-3",
+      "id": "acquisition_hash_recorded",
+      "title": "No acquisition hash recorded",
+      "detail": "Without a hash at acquisition, later integrity cannot be proven.",
+      "fix": "Record SHA-256 at acquisition and verify before every analysis."
+    },
+    {
+      "severity": "high",
+      "subject": "evidence-item-1",
+      "id": "chain_of_custody_complete",
+      "title": "Chain of custody is incomplete",
+      "detail": "Gaps in custody undermine admissibility and trust.",
+      "fix": "Log every transfer with person, time, purpose and seal state."
+    },
+    {
+      "severity": "high",
+      "subject": "evidence-item-2",
+      "id": "verification_hash_matches",
+      "title": "Verification hash does not match",
+      "detail": "A mismatched hash means the image changed or was corrupted.",
+      "fix": "Quarantine the image, re-image from original media, document why."
+    },
+    {
+      "severity": "high",
+      "subject": "evidence-item-3",
+      "id": "chain_of_custody_complete",
+      "title": "Chain of custody is incomplete",
+      "detail": "Gaps in custody undermine admissibility and trust.",
+      "fix": "Log every transfer with person, time, purpose and seal state."
+    },
+    {
+      "severity": "medium",
+      "subject": "evidence-item-1",
+      "id": "imaging_log_saved",
+      "title": "Imaging log not saved",
+      "detail": "Tool, settings and bad-sector handling must be reproducible.",
+      "fix": "Save the full imaging log with the case file."
+    },
+    {
+      "severity": "medium",
+      "subject": "evidence-item-1",
+      "id": "timezone_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Timeline errors of hours come from undocumented time bases.",
+      "fix": "Record device timezone, UTC offset and clock-skew measurement."
+    },
+    {
+      "severity": "medium",
+      "subject": "evidence-item-2",
+      "id": "original_sealed_stored",
+      "title": "Original media not sealed and stored",
+      "detail": "Unsealed originals invite tampering claims.",
+      "fix": "Seal, label and store originals in access-controlled storage."
+    },
+    {
+      "severity": "medium",
+      "subject": "evidence-item-3",
+      "id": "imaging_log_saved",
+      "title": "Imaging log not saved",
+      "detail": "Tool, settings and bad-sector handling must be reproducible.",
+      "fix": "Save the full imaging log with the case file."
+    },
+    {
+      "severity": "medium",
+      "subject": "evidence-item-3",
+      "id": "timezone_documented",
+      "title": "Timezone basis not documented",
+      "detail": "Timeline errors of hours come from undocumented time bases.",
+      "fix": "Record device timezone, UTC offset and clock-skew measurement."
+    },
+    {
+      "severity": "low",
+      "subject": "evidence-item-2",
+      "id": "analyst_notes_signed",
+      "title": "Analyst notes not signed",
+      "detail": "Unsigned notes weaken the examination record.",
+      "fix": "Sign and date contemporaneous analyst notes."
+    }
+  ]
+}

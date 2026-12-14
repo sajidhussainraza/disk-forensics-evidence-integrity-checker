@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "evidence_items": [
+    {
+      "id": "evidence-item-1",
+      "criticality": "critical",
+      "acquisition_hash_recorded": true,
+      "write_blocker_used": true,
+      "chain_of_custody_complete": true,
+      "verification_hash_matches": true,
+      "imaging_log_saved": true,
+      "original_sealed_stored": true,
+      "timezone_documented": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "evidence-item-2",
+      "criticality": "high",
+      "acquisition_hash_recorded": true,
+      "write_blocker_used": true,
+      "chain_of_custody_complete": true,
+      "verification_hash_matches": true,
+      "imaging_log_saved": true,
+      "original_sealed_stored": true,
+      "timezone_documented": true,
+      "analyst_notes_signed": true
+    },
+    {
+      "id": "evidence-item-3",
+      "criticality": "medium",
+      "acquisition_hash_recorded": true,
+      "write_blocker_used": true,
+      "chain_of_custody_complete": true,
+      "verification_hash_matches": true,
+      "imaging_log_saved": true,
+      "original_sealed_stored": true,
+      "timezone_documented": true,
+      "analyst_notes_signed": true
+    }
+  ]
+}
